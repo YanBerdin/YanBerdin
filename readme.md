@@ -1,10 +1,10 @@
-# `💫 Développeur Fullstack Next.js | Spécialiste e-commerce (10 ans terrain) | Conversion, UX & performance`
+# `💫 Développeur Fullstack Next.js | Spécialiste e-commerce (8 ans terrain) | Conversion, UX & performance`
 
 > **React · Next.js · TypeScript · PHP · Laravel · Node.js**
 
 🌱 La plupart des développeurs découvrent les vrais enjeux d'un site e-commerce quand ils lisent le brief.
 
-J’y ai passé dix ans : gestion e-commerce (jusqu’à 15 000 commandes/an), optimisation de la conversion et des opérations.
+J’y ai passé 8 ans : gestion e-commerce (jusqu’à 15 000 commandes/an), optimisation de la conversion et des opérations.
 
 Cette expérience terrain m’a conduit au développement web. Aujourd’hui, je conçois des applications fullstack de bout en bout (backend, front, data) avec une lecture directe des enjeux business : conversion, performance, fiabilité et architecture durable.
 
@@ -14,14 +14,14 @@ Je cherche à rejoindre une équipe (agence, startup ou PME) où les choix techn
 
 > 📚 Visitez mon portfolio [yanberdin.com](https://www.yanberdin.com)
 >
-> 📫 Pour me contacter [envoyer un email](mailto:yandevformation@gmail.com)
+> 📫 Pour me contacter [envoyer un email](mailto:yanberdin2025@gmail.com)
 >
 
 ---
 
 ## 🔴 Projet principal - Rouge Cardinal Company
 
-> Application fullstack pour une compagnie de théâtre parisienne — client réel, en production.
+> Application fullstack pour une compagnie de théâtre parisienne, en production.
 >
 > CMS pour la gestion autonome de contenu par une équipe non technique.
 
@@ -29,10 +29,10 @@ Je cherche à rejoindre une équipe (agence, startup ou PME) où les choix techn
 
 **Ce qui a été construit :**
 
-- BackOffice complet — gestion spectacles, agenda, presse, médiathèque, partenaires
+- BackOffice complet - gestion spectacles, agenda, presse, médiathèque, partenaires
 - Médiathèque avec déduplication SHA-256, tags, dossiers, thumbnails
 - Modèle d'autorisation hiérarchique : `visiteur < éditeur < admin`
-- Sécurité en 7 couches — RLS 100% sur 36 tables PostgreSQL, OWASP A05
+- Sécurité en 7 couches - RLS 100% sur 36 tables PostgreSQL, OWASP A05
 - Audit trail inviolable en base de données, avec traçabilité des actions administratives, sur 27 tables
 - Versioning automatique du contenu sur 9 types d'entités
 - Monitoring Sentry multi-runtime
