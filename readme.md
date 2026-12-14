@@ -36,7 +36,7 @@ Je cherche à rejoindre une équipe (agence, startup ou PME) où les choix techn
 - Audit trail inviolable en base de données, avec traçabilité des actions administratives, sur 27 tables
 - Versioning automatique du contenu sur 9 types d'entités
 - Monitoring Sentry multi-runtime
-- Tests unitaires et d'intégration avec Vitest
+- Tests automatisés : Vitest (unitaires et d'intégration), Playwright (E2E)
 - CI/CD GitHub Actions avec déploiement sur Vercel
 - Conformité RGPD avec rétention automatisée
 - Optimisation de l’authentification JWT réduisant le temps de validation de ~300 ms à 2–5 ms.
@@ -99,6 +99,7 @@ Je cherche à rejoindre une équipe (agence, startup ou PME) où les choix techn
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B)
+![playwright](https://img.shields.io/badge/-Playwright-252529?style=for-the-badge&logo=playwright&logoColor=white)
 ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
 
 ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
