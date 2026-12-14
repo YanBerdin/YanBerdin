@@ -45,7 +45,9 @@ Je cherche à rejoindre une équipe (agence, startup ou PME) où les choix techn
 
 > [rougecardinalcompany](https://github.com/YanBerdin/rougecardinalcompany)
 
-![rougecardinalcompany](<Doc/Capture d’écran_9-4-2026_2646_rougecardinal.yanberdin.com.jpeg>)
+![Home page desktop](<home-page-desktop.jpeg>)
+
+![Backoffice Dashboard](<Backoffice-Dashboard_compagnie-rouge-cardinal.fr.jpeg>)
 
 ---
 

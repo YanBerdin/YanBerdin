@@ -31,7 +31,7 @@ posted it.
 
 LinkedIn rewards dwell time, saves and comments, in that order. So:
 
-```
+```yml
 Line 1     the hook. Alone. It has to survive truncation at ~140 chars mobile.
 Line 2     the payoff of line 1, not setup for line 3.
 Body       short paragraphs, 1-3 lines each, blank line between every one.
